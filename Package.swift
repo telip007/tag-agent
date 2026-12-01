@@ -26,7 +26,7 @@ let package = Package(
     name: "Tag",
     platforms: [.macOS(.v15)],
     dependencies: [
-        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.11.1"),
+        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.0"),
         .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.2.0"),
         // Git submodule; see wiki/concepts/openrouter-sdk.md.
         .package(path: "Packages/OpenRouter"),
